@@ -708,9 +708,19 @@ const archetypes = [
       cn: { vision: "不知其几千里大的巨鱼。", taste: "维度的转换。你现在的环境太小了，容不下你。", nutrient: "积厚流光，升维思考。" },
       en: { vision: "A fish of unknown thousands of miles.", taste: "Kun. Dimensional shift. Your environment is too small for you.", nutrient: "Accumulate depth, upgrade dimension." }
     },
-    { char: '鸞', type: 'totem', 
-      cn: { vision: "带着铃声的神鸟。", taste: "和谐的预兆。世界正在归于平静。", nutrient: "鸾鸟和鸣，天下太平。" },
-      en: { vision: "Divine bird with bells.", taste: "Luan. Omen of harmony. The world is returning to peace.", nutrient: "Sing in harmony, peace on earth." }
+    { 
+      char: '鸞', 
+      type: 'totem', 
+      cn: { 
+        vision: "带着铃声的神鸟。神鸟振翅，解下铃索，破界飞往苍翠山海。", 
+        taste: "和谐的预兆。世界正在归于平静。然而真正的自性并非外在规训下的降噪，而是解开细小羁绊后的本然清明。", 
+        nutrient: "鸾鸟和鸣，天下太平。解铃破界，轻装上阵，自鸣天籁。" 
+      },
+      en: { 
+        vision: "Divine bird with bells. Spreading its wings, the bird casts off the tethered bells and breaks boundaries to soar into the mountains and seas.", 
+        taste: "Luan. Omen of harmony. The world is returning to peace. Yet true harmony is not compliance imposed by external rules, but sovereign clarity after untying subtle fetters.", 
+        nutrient: "Sing in harmony, peace on earth. Cast off the bells, break boundaries, travel light, and resonate with your own innate melody." 
+      }
     },
     // 蚩 (Chi) - 双重解读版
     { 
