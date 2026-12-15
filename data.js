@@ -970,5 +970,23 @@ const archetypes = [
           nutrient: "Unify myriad doings into a single token. Recall all energies; return to the source of the heart. Let all frequencies return to their rightful places."
         }
       ]
+    },
+    {
+      char: '青', // 九炁青天 · 琉璃湖水 · 心湖青莲
+      type: 'glyph',
+      cn: [
+        {
+          vision: "无垠青天之下，澄澈的湛蓝湖泊如无瑕琉璃，湖心一朵青莲亭亭净植，微风拂水，生机无尽。",
+          taste: "九炁青天之本色，万古长存的清凉生发之炁。同频感应，生机涌现。",
+          nutrient: "心湖青莲，神观取净。清凉生机，玄关投映。"
+        }
+      ],
+      en: [
+        {
+          vision: "Beneath a boundless azure sky, a crystal-clear blue lake shines like flawless lapis lazuli; at its heart, a cyan lotus stands pure and unstained as gentle breezes ripple the water in endless vitality.",
+          taste: "The primal hue of the Nine-Qi Azure Heaven, an eternal, refreshing vitality of genesis. Resonating in kindred frequency, vitality surges forth.",
+          nutrient: "Cyan lotus in the heart-lake, pure in divine contemplation; cool vitality projected through the Mysterious Pass."
+        }
+      ]
     }
 ];
